@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Space Grotesk', sans-serif;
+    background-image: radial-gradient(rgba(23, 22, 20, 0.06) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+
+  .font-display {
+    font-family: 'Syne', sans-serif;
+  }
+
+  .font-mono-tech {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+.box-shadow-hard {
+  box-shadow: 6px 6px 0px #171614;
+}
+
+.box-shadow-hard-sm {
+  box-shadow: 3px 3px 0px #171614;
+}
+
+.kraft-texture {
+  background-color: #d7b98e;
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.04) 0px,
+    rgba(255, 255, 255, 0.04) 2px,
+    transparent 2px,
+    transparent 6px
+  );
+}
