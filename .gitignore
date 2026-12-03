@@ -25,3 +25,5 @@ dist-ssr
 *.sln
 *.sw?
 
+# Convex backups
+portfolio-backup.zip
