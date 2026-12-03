@@ -25,5 +25,9 @@ dist-ssr
 *.sln
 *.sw?
 
+HEAD
 # Convex backups
+
+
+ee33b43 (Ignore convex backup zip)
 portfolio-backup.zip
